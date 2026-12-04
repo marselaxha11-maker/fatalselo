@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+body {
+  margin: 0;
+  background: transparent;
+  font-family: Impact, Arial Black, sans-serif;
+}
+#text {
+  text-align: center;
+  font-size: 64px;
+  color: white;
+  white-space: nowrap;
+  font-weight: 900;
+  text-shadow:
+    4px 4px 0 black,
+    -4px -4px 0 black,
+    4px -4px 0 black,
+    -4px 4px 0 black;
+}
+.yellow {
+  color: #ffc400;
+}
+</style>
+</head>
+<body>
+<div id="text"></div>
+<script>
+const messages = [
+'10K LIKE = <span class="yellow">SENS</span>',
+'TWITCH <span class="yellow">THESELOFN</span>',
+'FOLLOW PER <span class="yellow">GIOCARE</span>'
+];
+
+let i = 0;
+const text = document.getElementById("text");
+
+function changeText() {
+  text.innerHTML = messages[i];
+  i = (i + 1) % messages.length;
+}
+
+changeText();
+setInterval(changeText, 5000);
+</script>
+</body>
+</html>
